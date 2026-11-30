@@ -10,26 +10,20 @@ export const firm = {
   offices: [
     {
       label: "Guntur office",
-      line1: "3rd Lane, Ashok Nagar",
-      line2: "Lakshmipuram",
+      line1: "D.No: 5-66-212, 3rd Lane, Ashok Nagar",
+      line2: "Above Central Bank of India, Lakshmipuram Branch",
       city: "Guntur",
       state: "Andhra Pradesh",
-      pin: "522002",
-      mapQuery: "3rd Lane, Ashok Nagar, Lakshmipuram, Guntur, Andhra Pradesh 522002",
-    },
-    {
-      label: "Vijayawada office",
-      line1: "D.No: 40-6/1-7A, Ground Floor, Revenue Colony",
-      line2: "Park Street, Near Income Tax Office, Mogalrajpuram",
-      city: "Vijayawada",
-      state: "Andhra Pradesh",
-      pin: "520010",
-      mapQuery: "Revenue Colony, Park Street, Mogalrajpuram, Vijayawada, Andhra Pradesh 520010",
+      pin: "522006",
+      mapQuery: "Central Bank of India Lakshmipuram Branch, Ashok Nagar, Guntur, Andhra Pradesh 522006",
     },
   ],
   phone: "+91 99593 96789",
   phoneHref: "tel:+919959396789",
+  // Enquiry forms always go to this address (unless ENQUIRY_TO is set in Vercel).
   email: "info@mssadvisoryservices.com",
+  // Addresses shown to visitors on the site (home, contact page, footer).
+  emails: ["info@mssadvisoryservices.com", "auditor@mssadvisoryservices.com"],
   careersEmail: "info@mssadvisoryservices.com",
   hours: [
     { days: "Monday – Saturday", time: "9:00 AM – 5:00 PM" },

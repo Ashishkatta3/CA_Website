@@ -41,7 +41,9 @@ export default function Home() {
             <ul className="mt-10 flex flex-col items-center justify-center gap-x-8 gap-y-2 text-[14px] text-ink-2 sm:flex-row">
               <li className="flex items-center gap-1.5"><Icon name="pin" className="size-4" />{firm.offices.map((o) => o.city).join(" & ")}, India</li>
               <li><a href={firm.phoneHref} className="flex items-center gap-1.5 hover:text-link"><Icon name="phone" className="size-4" />{firm.phone}</a></li>
-              <li><a href={`mailto:${firm.email}`} className="flex items-center gap-1.5 hover:text-link"><Icon name="mail" className="size-4" />{firm.email}</a></li>
+              {firm.emails.map((e) => (
+                <li key={e}><a href={`mailto:${e}`} className="flex items-center gap-1.5 hover:text-link"><Icon name="mail" className="size-4" />{e}</a></li>
+              ))}
             </ul>
           </Reveal>
         </Container>

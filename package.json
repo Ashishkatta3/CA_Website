@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "check:calendar": "node scripts/check-calendar.mjs"
+    "check:calendar": "node scripts/check-calendar.mjs",
+    "test:e2e": "node --no-warnings scripts/e2e.mjs"
   },
   "dependencies": {
     "next": "16.3.8",
@@ -21,6 +22,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.3.8",
+    "playwright-core": "^1.65.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

@@ -46,7 +46,12 @@ export function Footer() {
           ))}
           <p className="mb-2">
             <a href={firm.phoneHref} className="hover:text-ink hover:underline">{firm.phone}</a> ·{" "}
-            <a href={`mailto:${firm.email}`} className="hover:text-ink hover:underline">{firm.email}</a>
+            {firm.emails.map((e, i) => (
+              <span key={e}>
+                {i > 0 && " · "}
+                <a href={`mailto:${e}`} className="hover:text-ink hover:underline">{e}</a>
+              </span>
+            ))}
           </p>
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <p>
