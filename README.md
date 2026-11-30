@@ -23,6 +23,7 @@ npm run dev          # http://localhost:3000
 | `npm run lint` | Run ESLint |
 | `npm run check:calendar` | Validate `src/content/calendar-updates.json` (official sources only) |
 | `npx tsc --noEmit` | Type-check |
+| `npm run test:e2e` | Browser end-to-end test against http://localhost:3000 (start `npm run dev` or `npm start` first; pass another URL after `--`). Needs Google Chrome and Node.js 22.18+ |
 
 ## Pages
 
