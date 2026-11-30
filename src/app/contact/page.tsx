@@ -51,7 +51,11 @@ export default async function ContactPage(props: PageProps<"/contact">) {
               </li>
               <li className="flex gap-3">
                 <Icon name="mail" className="mt-0.5 size-5 shrink-0 text-ink-2" />
-                <a href={`mailto:${firm.email}`} className="text-link hover:underline">{firm.email}</a>
+                <span className="flex flex-col gap-1">
+                  {firm.emails.map((e) => (
+                    <a key={e} href={`mailto:${e}`} className="text-link hover:underline">{e}</a>
+                  ))}
+                </span>
               </li>
               {firm.offices.map((o) => (
                 <li key={o.label} className="flex gap-3">
